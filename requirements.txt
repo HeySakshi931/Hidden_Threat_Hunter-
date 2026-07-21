@@ -1,0 +1,6 @@
+scapy
+netifaces
+mac-vendor-lookup
+colorama
+reportlab
+openpyxl
