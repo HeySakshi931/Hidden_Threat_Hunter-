@@ -34,7 +34,7 @@ This tool is intended **only for scanning networks you own or have explicit perm
 
 3. **Clone the repo and install Python dependencies**
    ```bash
-   git clone https://github.com/<your-username>/hidden-threat-hunter.git
+   git clone https://github.com/HeySakshi931/Hidden_Threat_Hunter-.git
    cd hidden-threat-hunter
    pip install -r requirements.txt
    ```
@@ -58,7 +58,7 @@ This tool is intended **only for scanning networks you own or have explicit perm
 
 2. **Clone the repo and install Python dependencies**
    ```bash
-   git clone https://github.com/<your-username>/hidden-threat-hunter.git
+   git clone https://github.com/HeySakshi931/Hidden_Threat_Hunter-.git
    cd hidden-threat-hunter
    pip3 install -r requirements.txt
    ```
@@ -73,7 +73,7 @@ This tool is intended **only for scanning networks you own or have explicit perm
 ### 🐧 Linux
 
 ```bash
-git clone https://github.com/<your-username>/hidden-threat-hunter.git
+git clone https://github.com/HeySakshi931/Hidden_Threat_Hunter-.git
 cd hidden-threat-hunter
 pip install -r requirements.txt
 sudo python3 hidden_threat_hunter.py
