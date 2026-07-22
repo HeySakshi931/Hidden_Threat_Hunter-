@@ -22,13 +22,62 @@ This tool is intended **only for scanning networks you own or have explicit perm
 
 ## Installation
 
+### 🪟 Windows
+
+1. **Install Python 3.8+** (if not already installed)
+   - Download from [python.org/downloads](https://www.python.org/downloads/)
+   - During setup, check ✅ **"Add Python to PATH"**
+
+2. **Install Npcap** (required for Scapy to capture packets)
+   - Download from [npcap.com/#download](https://npcap.com/#download)
+   - During install, check ✅ **"Install Npcap in WinPcap API-compatible mode"**
+
+3. **Clone the repo and install Python dependencies**
+   ```bash
+   git clone https://github.com/<your-username>/hidden-threat-hunter.git
+   cd hidden-threat-hunter
+   pip install -r requirements.txt
+   ```
+
+4. **Run as Administrator** (required for network scanning)
+   - Open **Command Prompt** or **PowerShell** as Administrator (right-click → "Run as administrator")
+   - Navigate to the project folder and run:
+     ```bash
+     python hidden_threat_hunter.py
+     ```
+
+> If Python isn't recognized as a command, re-check that "Add Python to PATH" was selected during install, or use `py` instead of `python`.
+
+### 🍎 macOS
+
+1. **Install Python 3.8+** (if not already installed)
+   - macOS often ships with an older Python; install a current version via [Homebrew](https://brew.sh/):
+     ```bash
+     brew install python
+     ```
+
+2. **Clone the repo and install Python dependencies**
+   ```bash
+   git clone https://github.com/<your-username>/hidden-threat-hunter.git
+   cd hidden-threat-hunter
+   pip3 install -r requirements.txt
+   ```
+
+3. **Run with `sudo`** (network scanning needs elevated privileges)
+   ```bash
+   sudo python3 hidden_threat_hunter.py
+   ```
+
+> If you see a permissions/socket error even with `sudo`, make sure you're using the same Python environment where the requirements were installed (`sudo python3 -m pip install -r requirements.txt` can help if `sudo` resolves to a different Python).
+
+### 🐧 Linux
+
 ```bash
 git clone https://github.com/<your-username>/hidden-threat-hunter.git
 cd hidden-threat-hunter
 pip install -r requirements.txt
+sudo python3 hidden_threat_hunter.py
 ```
-
-**Windows users:** also install [Npcap](https://npcap.com/#download) (check "Install Npcap in WinPcap API-compatible mode").
 
 ## Usage
 
