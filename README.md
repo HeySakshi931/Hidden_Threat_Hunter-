@@ -2,7 +2,7 @@
 
 **Discover Hidden Assets. Detect Threats. Secure Your Network.**
 
-A Python-based LAN network scanner that discovers every device on your network, fingerprints them (phone, laptop, printer, router, IoT, camera, etc.), flags security risks, and exports clean HTML / PDF / Excel reports.
+A Python-based LAN network scanner that discovers every device on your network, fingerprints them (phone, laptop,printer, router, IoT, camera, etc.), flags security risks, and exports clean HTML / PDF / Excel reports.
 
 ## Features
 - 🌐 Full LAN scan (ARP scan + ping sweep)
