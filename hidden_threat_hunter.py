@@ -2,7 +2,7 @@
 """
 ╔════════════════════════════════════════════════════════════════════╗
 ║               HIDDEN THREAT HUNTER                                  ║
-║               by Ms. Sakshi Ande                                    ║
+║                by Ms.Sakshi Ande                                    ║
 ║   Discover Hidden Assets. Detect Threats. Secure Your Network.      ║
 ║  Full LAN scan  |  Device fingerprinting  |  Security risk flags   ║
 ║  HTML + PDF + Excel export  |  Camera detection  |  Attack surface ║
