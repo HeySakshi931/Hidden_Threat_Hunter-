@@ -1,3 +1,4 @@
+<img width="1350" height="1080" alt="hidden_threat_hunter_card_landscape" src="https://github.com/user-attachments/assets/8390c901-ca8e-4d6f-92b5-425cae1b2cae" />
 # 🔍 Hidden Threat Hunter
 
 **Discover Hidden Assets. Detect Threats. Secure Your Network.**
